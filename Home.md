@@ -5,14 +5,8 @@ Welcome to the hello_git wiki!
 Markdown looks easy
 * bueno
 * bonito
-* facil
-
-*request*
-***
 
 request
->lksdmnlkmncv
->cdscksamld;c;
->cmdspom
->cdwmsp
+>lksdmnlkmncv  
+>cdscksamld;c;   
 response
