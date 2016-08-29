@@ -2,4 +2,17 @@ Welcome to the hello_git wiki!
 
 #this is my header
 
-Marido en lo oís easy
+Markdown looks easy
+* bueno
+* bonito
+* facil
+
+*request*
+***
+
+request
+>lksdmnlkmncv
+>cdscksamld;c;
+>cmdspom
+>cdwmsp
+response
