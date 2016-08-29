@@ -1,3 +1,5 @@
+[TOC]
+
 Welcome to the hello_git wiki!
 
 #this is my header
